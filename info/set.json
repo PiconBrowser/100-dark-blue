@@ -1,0 +1,13 @@
+{
+  "id": "100-dark-blue",
+  "title": "100x60 dark blue",
+  "size": "100x60",
+  "logoArea": "86x46",
+  "type": "dark",
+  "background": "blue",
+  "sample": "prosieben.png",
+  "files": 11619,
+  "updated": "2026-12-12T20:22:54Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
